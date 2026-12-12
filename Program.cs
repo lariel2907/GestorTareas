@@ -1,4 +1,4 @@
-﻿var tareas = new List<string> { "Estudiar Git", "Hacer el deber" };
+﻿var tareas = new List<string> { "Estudiar Git", "Hacer el deber", "No hacer nada todo el dia" };
 foreach (var tarea in tareas)
 {
  Console.WriteLine($"- {tarea}");
